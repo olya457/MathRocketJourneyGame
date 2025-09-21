@@ -1,4 +1,4 @@
-package com.mathrocketjourneygame
+package com.math.rocket.journey.game
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

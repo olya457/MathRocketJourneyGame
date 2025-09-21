@@ -1,4 +1,4 @@
-package com.mathrocketjourneygame
+package com.math.rocket.journey.game
 
 import android.app.Application
 import com.facebook.react.PackageList

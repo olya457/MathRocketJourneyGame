@@ -1,11 +1,10 @@
-const {getDefaultConfig, mergeConfig} = require('@react-native/metro-config');
 
-/**
- * Metro configuration
- * https://reactnative.dev/docs/metro
- *
- * @type {import('@react-native/metro-config').MetroConfig}
- */
-const config = {};
+const { getDefaultConfig } = require('@react-native/metro-config');
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+/** @type {import('@react-native/metro-config').MetroConfig} */
+module.exports = (async () => {
+  const config = await getDefaultConfig(__dirname);
+
+  config.resolver.assetExts = [...config.resolver.assetExts, 'MP4'];
+  return config;
+})();
