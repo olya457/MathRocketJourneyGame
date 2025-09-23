@@ -1,6 +1,6 @@
 workflows:
   sample-workflow:
-    name: Math Rocket Journey Game
+    name: JourneyGameAPIKey
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
